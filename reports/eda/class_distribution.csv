@@ -1,0 +1,16 @@
+class_name,annotation_rows,unique_images
+No finding,31818,10606
+Aortic enlargement,7162,3067
+Cardiomegaly,5427,2300
+Pleural thickening,4842,1981
+Pulmonary fibrosis,4655,1617
+Lung Opacity,2483,1322
+Other lesion,2203,1134
+Pleural effusion,2476,1032
+Nodule/Mass,2580,826
+Infiltration,1247,613
+Calcification,960,452
+ILD,1000,386
+Consolidation,556,353
+Atelectasis,279,186
+Pneumothorax,226,96
