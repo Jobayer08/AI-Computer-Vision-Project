@@ -1,0 +1,21 @@
+label_combination,image_count
+(),10606
+"('Aortic enlargement', 'Cardiomegaly')",709
+"('Aortic enlargement', 'Cardiomegaly', 'Pleural thickening')",224
+"('Aortic enlargement',)",142
+"('Cardiomegaly',)",94
+"('Aortic enlargement', 'Cardiomegaly', 'Pulmonary fibrosis')",75
+"('Aortic enlargement', 'Pleural thickening')",69
+"('Aortic enlargement', 'Cardiomegaly', 'Other lesion')",55
+"('Aortic enlargement', 'Cardiomegaly', 'Pleural effusion', 'Pleural thickening')",51
+"('Pleural thickening', 'Pulmonary fibrosis')",50
+"('Aortic enlargement', 'Cardiomegaly', 'Pleural thickening', 'Pulmonary fibrosis')",41
+"('Aortic enlargement', 'Cardiomegaly', 'Lung Opacity')",39
+"('Aortic enlargement', 'Pulmonary fibrosis')",38
+"('Pulmonary fibrosis',)",38
+"('Aortic enlargement', 'Cardiomegaly', 'Other lesion', 'Pleural thickening')",34
+"('Aortic enlargement', 'Pleural effusion', 'Pleural thickening')",32
+"('Aortic enlargement', 'Cardiomegaly', 'Lung Opacity', 'Other lesion')",29
+"('Aortic enlargement', 'Pleural thickening', 'Pulmonary fibrosis')",25
+"('Aortic enlargement', 'Nodule/Mass')",25
+"('Aortic enlargement', 'Other lesion')",23
