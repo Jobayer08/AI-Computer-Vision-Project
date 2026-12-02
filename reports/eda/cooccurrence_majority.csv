@@ -1,0 +1,15 @@
+class_name,Aortic enlargement,Atelectasis,Calcification,Cardiomegaly,Consolidation,ILD,Infiltration,Lung Opacity,Nodule/Mass,Other lesion,Pleural effusion,Pleural thickening,Pneumothorax,Pulmonary fibrosis
+Aortic enlargement,2346,11,50,1331,27,43,52,166,140,136,173,353,4,343
+Atelectasis,11,62,5,8,8,2,4,9,6,5,18,26,0,35
+Calcification,50,5,177,22,4,11,1,12,34,21,18,60,1,65
+Cardiomegaly,1331,8,22,1817,14,21,21,100,69,109,102,185,2,171
+Consolidation,27,8,4,14,121,1,26,79,27,11,47,33,1,25
+ILD,43,2,11,21,1,152,21,11,10,11,20,29,2,30
+Infiltration,52,4,1,21,26,21,245,77,19,14,53,62,2,110
+Lung Opacity,166,9,12,100,79,11,77,547,85,63,231,151,18,134
+Nodule/Mass,140,6,34,69,27,10,19,85,405,44,47,88,4,92
+Other lesion,136,5,21,109,11,11,14,63,44,362,78,85,15,78
+Pleural effusion,173,18,18,102,47,20,53,231,47,78,634,327,31,177
+Pleural thickening,353,26,60,185,33,29,62,151,88,85,327,882,11,357
+Pneumothorax,4,0,1,2,1,2,2,18,4,15,31,11,58,12
+Pulmonary fibrosis,343,35,65,171,25,30,110,134,92,78,177,357,12,1017
